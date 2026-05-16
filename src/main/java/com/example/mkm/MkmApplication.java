@@ -10,6 +10,8 @@ public class MkmApplication {
     {
         SpringApplication.run(MkmApplication.class, args);
         System.out.println(("I am  A class"));
+        System.out.println(("I am  B class"));
+        System.out.println(("I am  C class"));
 
     }
 
